@@ -54,3 +54,41 @@ This project uses a **dual component approach**:
 - Main CSS file: `app/assets/css/main.css`
 - shadcn theme: "new-york" style with neutral base color
 - Uses Lucide icons
+
+## PR Automation Instructions
+
+### Quick PR Creation
+When the user types "pr", immediately:
+1. Create a feature branch from main with format: `feature/[descriptive-name]`
+2. Push current changes to the new branch
+3. Create a GitHub PR with:
+   - Descriptive title summarizing the changes
+   - Summary section with bullet points of key changes
+   - Test plan section with verification steps
+4. Return the PR URL for review
+
+### Branch Naming Convention
+- `feature/[description]` - New features
+- `fix/[description]` - Bug fixes
+- `refactor/[description]` - Code improvements
+- `docs/[description]` - Documentation updates
+
+### PR Template Format
+```
+## Summary
+- Key change 1
+- Key change 2
+- Key change 3
+
+## Test plan
+- [ ] Run `pnpm dev` and verify app starts
+- [ ] Test new functionality works as expected
+- [ ] Run `pnpm build` successfully
+- [ ] Verify no TypeScript errors
+```
+
+## Important Instructions
+- Do what has been asked; nothing more, nothing less
+- NEVER create files unless absolutely necessary for achieving your goal
+- ALWAYS prefer editing an existing file to creating a new one
+- NEVER proactively create documentation files (*.md) or README files unless explicitly requested
